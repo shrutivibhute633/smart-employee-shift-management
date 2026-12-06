@@ -1,0 +1,57 @@
+shift_id,employee_id,employee_name,department,store_id,shift_date,start_time,end_time,status
+SHF001,EMP001,Aarav Sharma,Customer Support,STORE-01,2026-12-01,06:00,14:00,Completed
+SHF002,EMP002,Priya Nair,Customer Support,STORE-01,2026-12-01,06:00,14:00,Completed
+SHF003,EMP003,Rohan Verma,Sales,STORE-01,2026-12-01,09:00,17:00,Completed
+SHF004,EMP004,Ananya Iyer,Sales,STORE-01,2026-12-01,09:00,17:00,Completed
+SHF005,EMP005,Vikram Patel,Inventory,STORE-02,2026-12-01,06:00,14:00,Completed
+SHF006,EMP007,Karthik Reddy,Cashier,STORE-02,2026-12-01,09:00,17:00,Completed
+SHF007,EMP008,Meera Joshi,Cashier,STORE-02,2026-12-01,14:00,22:00,Completed
+SHF008,EMP009,Arjun Mehta,Operations,STORE-03,2026-12-01,09:00,17:00,Completed
+SHF009,EMP001,Aarav Sharma,Customer Support,STORE-01,2026-12-02,09:00,17:00,Completed
+SHF010,EMP001,Aarav Sharma,Customer Support,STORE-02,2026-12-02,13:00,21:00,Completed
+SHF011,EMP006,Sneha Kulkarni,Inventory,STORE-01,2026-12-02,06:00,14:00,Completed
+SHF012,EMP010,Divya Menon,Operations,STORE-03,2026-12-02,09:00,17:00,Completed
+SHF013,EMP011,Siddharth Rao,Customer Support,STORE-03,2026-12-02,14:00,22:00,Completed
+SHF014,EMP012,Neha Gupta,Sales,STORE-02,2026-12-02,09:00,17:00,Completed
+SHF015,EMP013,Aditya Deshmukh,Inventory,STORE-04,2026-12-02,06:00,14:00,Completed
+SHF016,EMP014,Kavya Krishnan,Cashier,STORE-04,2026-12-02,11:00,19:00,Completed
+SHF017,EMP002,Priya Nair,Customer Support,STORE-01,2026-12-03,09:00,17:00,Completed
+SHF018,EMP003,Rohan Verma,Sales,STORE-01,2026-12-03,14:00,22:00,Completed
+SHF019,EMP004,Ananya Iyer,Sales,STORE-01,2026-12-03,14:00,22:00,Completed
+SHF020,EMP015,Rahul Chatterjee,Operations,STORE-02,2026-12-03,09:00,17:00,Completed
+SHF021,EMP016,Pooja Malhotra,Sales,STORE-03,2026-12-03,09:00,17:00,Completed
+SHF022,EMP017,Nikhil Bansal,Customer Support,STORE-04,2026-12-03,06:00,14:00,Completed
+SHF023,EMP018,Tanvi Kapoor,Cashier,STORE-01,2026-12-03,11:00,19:00,Completed
+SHF024,EMP019,Varun Saxena,Inventory,STORE-03,2026-12-03,06:00,14:00,Completed
+SHF025,EMP005,Vikram Patel,Inventory,STORE-02,2026-12-04,06:00,14:00,Completed
+SHF026,EMP005,Vikram Patel,Inventory,STORE-02,2026-12-04,08:00,16:00,Completed
+SHF027,EMP006,Sneha Kulkarni,Inventory,STORE-01,2026-12-04,14:00,22:00,Completed
+SHF028,EMP007,Karthik Reddy,Cashier,STORE-02,2026-12-04,09:00,17:00,Completed
+SHF029,EMP008,Meera Joshi,Cashier,STORE-02,2026-12-04,09:00,17:00,Completed
+SHF030,EMP012,Neha Gupta,Sales,STORE-02,2026-12-04,14:00,22:00,Completed
+SHF031,EMP020,Ishita Bose,Operations,STORE-04,2026-12-04,09:00,17:00,Completed
+SHF032,EMP014,Kavya Krishnan,Cashier,STORE-04,2026-12-04,15:00,23:00,Completed
+SHF033,EMP009,Arjun Mehta,Operations,STORE-03,2026-12-05,06:00,14:00,Scheduled
+SHF034,EMP010,Divya Menon,Operations,STORE-03,2026-12-05,06:00,14:00,Scheduled
+SHF035,EMP011,Siddharth Rao,Customer Support,STORE-03,2026-12-05,14:00,22:00,Scheduled
+SHF036,EMP011,Siddharth Rao,Customer Support,STORE-01,2026-12-05,18:00,23:00,Scheduled
+SHF037,EMP013,Aditya Deshmukh,Inventory,STORE-04,2026-12-05,09:00,17:00,Scheduled
+SHF038,EMP015,Rahul Chatterjee,Operations,STORE-02,2026-12-05,14:00,22:00,Scheduled
+SHF039,EMP017,Nikhil Bansal,Customer Support,STORE-04,2026-12-05,09:00,17:00,Scheduled
+SHF040,EMP018,Tanvi Kapoor,Cashier,STORE-01,2026-12-05,09:00,17:00,Scheduled
+SHF041,EMP001,Aarav Sharma,Customer Support,STORE-01,2026-12-06,06:00,14:00,Scheduled
+SHF042,EMP002,Priya Nair,Customer Support,STORE-01,2026-12-06,06:00,14:00,Scheduled
+SHF043,EMP003,Rohan Verma,Sales,STORE-01,2026-12-06,09:00,17:00,Scheduled
+SHF044,EMP016,Pooja Malhotra,Sales,STORE-03,2026-12-06,09:00,17:00,Scheduled
+SHF045,EMP016,Pooja Malhotra,Sales,STORE-04,2026-12-06,15:00,23:00,Scheduled
+SHF046,EMP019,Varun Saxena,Inventory,STORE-03,2026-12-06,11:00,19:00,Scheduled
+SHF047,EMP020,Ishita Bose,Operations,STORE-04,2026-12-06,14:00,22:00,Scheduled
+SHF048,EMP007,Karthik Reddy,Cashier,STORE-02,2026-12-06,14:00,22:00,Pending
+SHF049,EMP004,Ananya Iyer,Sales,STORE-01,2026-12-07,09:00,17:00,Scheduled
+SHF050,EMP008,Meera Joshi,Cashier,STORE-02,2026-12-07,06:00,14:00,Scheduled
+SHF051,EMP010,Divya Menon,Operations,STORE-03,2026-12-07,09:00,17:00,Scheduled
+SHF052,EMP012,Neha Gupta,Sales,STORE-02,2026-12-07,11:00,19:00,Scheduled
+SHF053,EMP013,Aditya Deshmukh,Inventory,STORE-04,2026-12-07,06:00,14:00,Scheduled
+SHF054,EMP014,Kavya Krishnan,Cashier,STORE-04,2026-12-07,14:00,22:00,Scheduled
+SHF055,EMP018,Tanvi Kapoor,Cashier,STORE-01,2026-12-07,14:00,22:00,Pending
+SHF056,EMP019,Varun Saxena,Inventory,STORE-03,2026-12-07,09:00,17:00,Pending
